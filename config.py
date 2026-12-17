@@ -29,9 +29,12 @@ MANUAL_DIR.mkdir(exist_ok=True)
 SOURCES = [
     # ---- Governance / Operations -------------------------------------------
     {
-        "id": "mga_ops_manual_2026",
-        "title": "IEEE MGA Operations Manual (2026)",
-        "url": "https://mga.ieee.org/images/files/board-committees/Ops%20Manual/Current%20MGA%20Operations%20Manual%202026_23%20February%202026.pdf",
+        "id": "mga_ops_manual",
+        "title": "IEEE MGA Operations Manual (changes through 21 Nov 2026)",
+        # Stable "current edition" link from mga.ieee.org/board-committees/operations-manual.
+        # When a new edition is posted: update the date in the title, delete the
+        # cached data/docs/mga_ops_manual.pdf, and re-run `python ingest.py`.
+        "url": "https://mga.ieee.org/images/files/board-committees/Ops%20Manual/MGA%20Operations%20Manual.pdf",
         "category": "Governance / Operations",
         "type": "pdf",
     },
